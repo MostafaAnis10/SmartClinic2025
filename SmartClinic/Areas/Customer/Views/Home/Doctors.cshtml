@@ -1,0 +1,31 @@
+﻿@model IEnumerable<SmartClinic.Models.Doctor>
+
+<section id="doctors" class="doctors section py-5">
+    <div class="container section-title text-center mb-5" data-aos="fade-up">
+        <h2 class="fw-bold text-primary">Doctors</h2>
+        <p class="text-muted">Meet Our Professional Medical Team</p>
+    </div>
+
+    <div class="container">
+        <div class="row gy-4">
+            @foreach (var doctor in Model)
+            {
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card shadow-sm border-0 d-flex flex-row align-items-center p-3">
+                        <div class="pic me-3">
+                            <img src="@Url.Content($"~/Images/doctors/{(string.IsNullOrEmpty(doctor.Img) ? "default.jpg" : doctor.Img)}")"
+                                 class="img-fluid rounded-circle"
+                                 alt="@doctor.FullName"
+                                 style="width:100px; height:100px; object-fit:cover;" />
+
+                        </div>
+                        <div class="member-info">
+                            <h5 class="fw-bold mb-1">@doctor.FullName</h5>
+                            <p class="text-muted mb-0">@doctor.specialization?.Name</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

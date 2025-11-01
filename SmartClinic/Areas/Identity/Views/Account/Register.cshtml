@@ -1,0 +1,141 @@
+﻿@model SmartClinic.View_Models.RegisterVM
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .register-card {
+        background: #fff;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        transition: all 0.4s ease;
+        width: 420px;
+        padding: 35px 30px;
+        animation: fadeIn 0.8s ease-in-out;
+    }
+
+        .register-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+        }
+
+    .form-label {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .input-group-text {
+        background-color: #1976d2 !important;
+        border: none;
+    }
+
+    .input-group .form-control {
+        border-left: none;
+        border-radius: 0 8px 8px 0;
+        box-shadow: none;
+    }
+
+    .btn-primary {
+        background-color: #1976d2;
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+        .btn-primary:hover {
+            background-color: #125ea2;
+            transform: scale(1.02);
+        }
+
+    .text-muted a {
+        text-decoration: none;
+    }
+
+        .text-muted a:hover {
+            text-decoration: underline;
+        }
+
+  
+</style>
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="register-card">
+        <div class="text-center mb-4">
+            <i class="bi bi-person-plus-fill text-primary" style="font-size: 3rem;"></i>
+            <h3 class="fw-bold text-primary mt-2">Create Your Account</h3>
+            <p class="text-muted">Join <strong>SmartClinic</strong> today 🚀</p>
+        </div>
+
+        <form asp-action="Register" method="post">
+            <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="UserName" class="form-label">Username</label>
+                <div class="input-group">
+                    <span class="input-group-text text-white"><i class="bi bi-person-fill"></i></span>
+                    <input asp-for="UserName" class="form-control" placeholder="Enter your username" />
+                </div>
+                <span asp-validation-for="UserName" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label">Email</label>
+                <div class="input-group">
+                    <span class="input-group-text text-white"><i class="bi bi-envelope-fill"></i></span>
+                    <input asp-for="Email" class="form-control" placeholder="Enter your email" />
+                </div>
+                <span asp-validation-for="Email" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Address" class="form-label">Address</label>
+                <div class="input-group">
+                    <span class="input-group-text text-white"><i class="bi bi-geo-alt-fill"></i></span>
+                    <input asp-for="Address" class="form-control" placeholder="Enter your address" />
+                </div>
+                <span asp-validation-for="Address" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Password" class="form-label">Password</label>
+                <div class="input-group">
+                    <span class="input-group-text text-white"><i class="bi bi-lock-fill"></i></span>
+                    <input asp-for="Password" class="form-control" type="password" placeholder="Enter your password" />
+                </div>
+                <span asp-validation-for="Password" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="ConfirmPassword" class="form-label">Confirm Password</label>
+                <div class="input-group">
+                    <span class="input-group-text text-white"><i class="bi bi-shield-check"></i></span>
+                    <input asp-for="ConfirmPassword" class="form-control" type="password" placeholder="Confirm your password" />
+                </div>
+                <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 fw-semibold py-2 rounded-pill">
+                <i class="bi bi-person-check-fill me-1"></i> Register
+            </button>
+
+            <div class="text-center mt-3">
+                <p class="text-muted mb-0">
+                    Already have an account?
+                    <a href="/Identity/Account/Login" class="text-primary fw-semibold">Login here</a>
+                </p>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

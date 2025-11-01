@@ -1,0 +1,678 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\controllers\\cliniccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\controllers\\cliniccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\customer\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\customer\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\customer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\customer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\controllers\\specializationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\controllers\\specializationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\identity\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\identity\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\identity\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\identity\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\views\\appointment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\views\\appointment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\customer\\views\\home\\createappointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\customer\\views\\home\\createappointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\views\\shared\\_customerlayout .cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\views\\shared\\_customerlayout .cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\views\\appointment\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\views\\appointment\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\admin\\views\\appointment\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\admin\\views\\appointment\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\view models\\appointmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\view models\\appointmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\view models\\patienvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\view models\\patienvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\customer\\views\\home\\clinic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\customer\\views\\home\\clinic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\view models\\doctorvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\view models\\doctorvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\view models\\clinicvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\view models\\clinicvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\mapping\\mappingprofile..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\mapping\\mappingprofile..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\view models\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\view models\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\identity\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\identity\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\identity\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\identity\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\view models\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\view models\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\identity\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\identity\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\identity\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\identity\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\areas\\customer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\areas\\customer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|c:\\users\\mostafa anis\\source\\repos\\smartclinic\\smartclinic\\migrations\\20251031115407_authtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37654F8D-3D31-4CD8-AECA-6AC5D687CC7C}|SmartClinic\\SmartClinic.csproj|solutionrelative:smartclinic\\migrations\\20251031115407_authtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Customer\\Views\\Home\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Customer\\Views\\Home\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T11:33:34.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpecializationController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\SpecializationController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Controllers\\SpecializationController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\SpecializationController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Controllers\\SpecializationController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:25:52.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClinicController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\ClinicController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Controllers\\ClinicController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\ClinicController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Controllers\\ClinicController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:25:01.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:01:17.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:50:39.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T16:38:55.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Program.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Program.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Program.cs",
+              "RelativeToolTip": "SmartClinic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:25:54.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Identity\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Identity\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T18:39:57.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:24:51.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Views\\Appointment\\Index.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Views\\Appointment\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Views\\Appointment\\Index.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Views\\Appointment\\Index.cshtml",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAuwCYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T22:51:27.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "SmartClinic\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T18:47:26.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:17:46.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Views\\Appointment\\Create.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Views\\Appointment\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Views\\Appointment\\Create.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Views\\Appointment\\Create.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAewGQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T19:33:47.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SmartClinic\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABcAAAAAyczMzMwmwCAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T11:58:09.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Views\\Appointment\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Admin\\Views\\Appointment\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Admin\\Views\\Appointment\\Edit.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Admin\\Views\\Appointment\\Edit.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAewFsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T19:33:52.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppointmentVM.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\AppointmentVM.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\View Models\\AppointmentVM.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\AppointmentVM.cs",
+              "RelativeToolTip": "SmartClinic\\View Models\\AppointmentVM.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:24:32.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_CustomerLayout .cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\Shared\\_CustomerLayout .cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Views\\Shared\\_CustomerLayout .cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\Shared\\_CustomerLayout .cshtml",
+              "RelativeToolTip": "SmartClinic\\Views\\Shared\\_CustomerLayout .cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAHUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T14:09:32.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateAppointment.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\Home\\CreateAppointment.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Customer\\Views\\Home\\CreateAppointment.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\Home\\CreateAppointment.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Customer\\Views\\Home\\CreateAppointment.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T19:25:13.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PatienVM.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\PatienVM.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\View Models\\PatienVM.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\PatienVM.cs",
+              "RelativeToolTip": "SmartClinic\\View Models\\PatienVM.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wBMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:24:50.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Models\\Appointment.cs",
+              "RelativeToolTip": "SmartClinic\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:24:20.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Models\\Patient.cs",
+              "RelativeToolTip": "SmartClinic\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:24:18.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\View Models\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\RegisterVM.cs",
+              "RelativeToolTip": "SmartClinic\\View Models\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:03:29.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Identity\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Identity\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAuwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T12:14:03.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClinicVM.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\ClinicVM.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\View Models\\ClinicVM.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\ClinicVM.cs",
+              "RelativeToolTip": "SmartClinic\\View Models\\ClinicVM.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:29:31.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Clinic.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\Home\\Clinic.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Customer\\Views\\Home\\Clinic.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\Home\\Clinic.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Customer\\Views\\Home\\Clinic.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T17:32:39.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DoctorVM.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\DoctorVM.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\View Models\\DoctorVM.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\DoctorVM.cs",
+              "RelativeToolTip": "SmartClinic\\View Models\\DoctorVM.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:46:43.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MappingProfile..cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Mapping\\MappingProfile..cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Mapping\\MappingProfile..cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Mapping\\MappingProfile..cs",
+              "RelativeToolTip": "SmartClinic\\Mapping\\MappingProfile..cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:55:06.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\LoginVM.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\View Models\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\View Models\\LoginVM.cs",
+              "RelativeToolTip": "SmartClinic\\View Models\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T14:07:08.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "SmartClinic\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T11:44:04.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwG4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T14:46:29.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SmartClinic\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T11:48:00.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Identity\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Identity\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T14:02:06.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Identity\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Identity\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Identity\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T13:51:09.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SmartClinic\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T14:01:37.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SmartClinic\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T14:01:40.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SmartClinic\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T13:46:30.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SmartClinic\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SmartClinic\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T13:52:53.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251031115407_AuthTable.cs",
+              "DocumentMoniker": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Migrations\\20251031115407_AuthTable.cs",
+              "RelativeDocumentMoniker": "SmartClinic\\Migrations\\20251031115407_AuthTable.cs",
+              "ToolTip": "C:\\Users\\Mostafa Anis\\source\\repos\\SmartClinic\\SmartClinic\\Migrations\\20251031115407_AuthTable.cs",
+              "RelativeToolTip": "SmartClinic\\Migrations\\20251031115407_AuthTable.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T11:54:08.236Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

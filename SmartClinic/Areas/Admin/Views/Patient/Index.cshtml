@@ -1,0 +1,290 @@
+﻿@model IEnumerable<SmartClinic.View_Models.PatienVM>
+
+@{
+    ViewData["Title"] = "Patients Management";
+}
+
+<style>
+    body {
+        background-color: #f8fafc;
+    }
+
+    /* ====== Header ====== */
+    .page-header {
+        border-bottom: 3px solid #0d6efd;
+        background: linear-gradient(90deg, #0d6efd, #0dcaf0);
+        color: white;
+        border-radius: 12px;
+        padding: 20px 25px;
+        box-shadow: 0 4px 10px rgba(13, 110, 253, 0.2);
+    }
+
+        .page-header h2 {
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+    .btn-primary {
+        background: linear-gradient(90deg, #0d6efd, #0dcaf0);
+        border: none;
+    }
+
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #0b5ed7, #0aa2c2);
+        }
+
+    /* ====== Table Style ====== */
+    .table-container {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        overflow: hidden;
+    }
+
+    .table th {
+        background-color: #e8f0fe !important;
+        color: #0d6efd;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        border-bottom: 2px solid #dce4f7 !important;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f0f8ff;
+    }
+
+    /* ====== Action Buttons ====== */
+    .action-btn {
+        border: none;
+        padding: 6px 12px;
+        border-radius: 30px;
+        font-size: 0.85rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        transition: all 0.3s ease-in-out;
+        font-weight: 500;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+        .action-btn i {
+            font-size: 15px;
+        }
+
+        .action-btn.view {
+            background: #0dcaf0;
+            color: white;
+        }
+
+            .action-btn.view:hover {
+                background: #31d2f2;
+            }
+
+        .action-btn.edit {
+            background: #ffc107;
+            color: #212529;
+        }
+
+            .action-btn.edit:hover {
+                background: #ffca2c;
+            }
+
+        .action-btn.delete {
+            background: #dc3545;
+            color: white;
+        }
+
+            .action-btn.delete:hover {
+                background: #bb2d3b;
+            }
+
+    /* ====== Pagination ====== */
+    .pagination .page-link {
+        border-radius: 50% !important;
+        margin: 0 3px;
+        border: none;
+        color: #0d6efd;
+        font-weight: 500;
+    }
+
+    .pagination .page-item.active .page-link {
+        background-color: #0d6efd;
+        color: white;
+        box-shadow: 0 2px 8px rgba(13, 110, 253, 0.4);
+    }
+
+    .pagination .page-link:hover {
+        background-color: #e8f0fe;
+    }
+</style>
+
+<div class="container py-5">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4 page-header">
+        <h2 class="mb-0">
+            <i class="bi bi-person-hearts me-2"></i> Patients Management
+        </h2>
+        <a asp-action="Create" class="btn btn-light text-primary fw-semibold rounded-pill px-4 shadow-sm">
+            <i class="bi bi-plus-circle me-2"></i> Add Patient
+        </a>
+    </div>
+
+    <!-- Search -->
+    <form method="get" class="mb-4">
+        <div class="input-group shadow-sm">
+            <input type="text" name="search" value="@ViewBag.Search" class="form-control rounded-start-pill"
+                   placeholder="🔍 Search by name, phone or email..." />
+            <button type="submit" class="btn btn-primary rounded-end-pill px-4">
+                <i class="bi bi-search"></i> Search
+            </button>
+            @if (!string.IsNullOrEmpty(ViewBag.Search))
+            {
+                <a asp-action="Index" class="btn btn-outline-secondary rounded-pill ms-2">
+                    <i class="bi bi-x-circle"></i> Reset
+                </a>
+            }
+        </div>
+    </form>
+
+    <!-- Table -->
+    <div class="table-container">
+        <table class="table table-hover align-middle mb-0">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>@Html.DisplayNameFor(m => m.First().FullName)</th>
+                    <th>@Html.DisplayNameFor(m => m.First().PhoneNumber)</th>
+                    <th>@Html.DisplayNameFor(m => m.First().Email)</th>
+                    <th>@Html.DisplayNameFor(m => m.First().DateOfBirth)</th>
+                    <th>@Html.DisplayNameFor(m => m.First().Address)</th>
+                    <th>@Html.DisplayNameFor(m => m.First().AppointmentsCount)</th>
+                    <th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    int index = 1 + ((ViewBag.CurrentPage - 1) * 5);
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@index</td>
+                            <td class="fw-semibold">@item.FullName</td>
+                            <td>@item.PhoneNumber</td>
+                            <td>@item.Email</td>
+                            <td>@(item.DateOfBirth?.ToString("yyyy-MM-dd") ?? "-")</td>
+                            <td>@item.Address</td>
+                            <td class="text-center">@item.AppointmentsCount</td>
+                            <td class="text-center">
+                                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                                    
+                                    <a asp-action="Edit" asp-route-id="@item.Id" class="action-btn edit" title="Edit">
+                                        <i class="bi bi-pencil-square"></i> Edit
+                                    </a>
+                                    <a href="javascript:void(0);"
+                                       class="action-btn delete"
+                                       data-id="@item.Id"
+                                       data-name="@item.FullName"
+                                       onclick="openDeleteModal(this)">
+                                        <i class="bi bi-trash"></i> Delete
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        index++;
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="8" class="text-center text-muted py-4">
+                            <i class="bi bi-inbox fs-4"></i>
+                            <div>No patients found.</div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Pagination -->
+    @if (ViewBag.TotalPages > 1)
+    {
+        <nav class="mt-4 d-flex justify-content-center">
+            <ul class="pagination pagination-sm mb-0">
+                <li class="page-item @(ViewBag.CurrentPage == 1 ? "disabled" : "")">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-page="@(ViewBag.CurrentPage - 1)"
+                       asp-route-search="@ViewBag.Search">«</a>
+                </li>
+
+                @for (int i = 1; i <= (int)ViewBag.TotalPages; i++)
+                {
+                    <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-page="@i"
+                           asp-route-search="@ViewBag.Search">@i</a>
+                    </li>
+                }
+
+                <li class="page-item @(ViewBag.CurrentPage == ViewBag.TotalPages ? "disabled" : "")">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-page="@(ViewBag.CurrentPage + 1)"
+                       asp-route-search="@ViewBag.Search">»</a>
+                </li>
+            </ul>
+        </nav>
+    }
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content shadow">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="deleteModalLabel">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i> Confirm Delete
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="fw-semibold text-center mb-3">
+                    Are you sure you want to delete <span id="patientName" class="text-danger fw-bold"></span>?
+                </p>
+                <p class="text-center text-muted small">This action cannot be undone.</p>
+            </div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Cancel</button>
+                <a id="confirmDeleteBtn" class="btn btn-danger rounded-pill px-4">
+                    <i class="bi bi-trash"></i> Delete
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        let deleteId = 0;
+
+        function openDeleteModal(button) {
+            deleteId = button.getAttribute("data-id");
+            const name = button.getAttribute("data-name");
+            document.getElementById("patientName").textContent = name;
+            const modal = new bootstrap.Modal(document.getElementById("deleteModal"));
+            modal.show();
+        }
+
+        document.getElementById("confirmDeleteBtn").addEventListener("click", function () {
+            if (deleteId) {
+                window.location.href = `/Admin/Patient/Delete/${deleteId}`;
+            }
+        });
+    </script>
+}

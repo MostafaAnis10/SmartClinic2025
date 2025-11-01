@@ -1,0 +1,81 @@
+﻿@model IEnumerable<SmartClinic.Models.Specialization>
+
+<section id="departments" class="departments section py-5">
+
+    <!-- Section Title -->
+    <div class="container section-title text-center mb-5" data-aos="fade-up">
+        <h2 class="fw-bold text-primary">Departments</h2>
+        <p class="text-muted">Explore our medical specialties and departments</p>
+    </div>
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+            <!-- قائمة التخصصات -->
+            <div class="col-lg-3 mb-4 mb-lg-0">
+                <ul class="nav nav-tabs flex-column">
+                    @{
+                        int index = 1;
+                        foreach (var dep in Model)
+                        {
+                            string activeClass = index == 1 ? "active show" : "";
+                            <li class="nav-item">
+                                <a class="nav-link @activeClass"
+                                   data-bs-toggle="tab"
+                                   href="#departments-tab-@index">
+                                    @dep.Name
+                                </a>
+                            </li>
+                            ;
+                            index++;
+                        }
+                    }
+                </ul>
+            </div>
+
+            <!-- تفاصيل التخصصات -->
+            <div class="col-lg-9">
+                <div class="tab-content">
+                    @{
+                        int index2 = 1;
+                        foreach (var dep in Model)
+                        {
+                            string activeClass = index2 == 1 ? "active show" : "";
+
+                            // صور ثابتة حسب الترتيب أو fallback إلى default
+                            string[] images = new[]
+                            {
+                                        "departments-1.jpg",
+                                        "departments-2.jpg",
+                                        "departments-3.jpg",
+                                        "departments-4.jpg",
+                                        "departments-5.jpg"
+                                        };
+                            string imagePath = Url.Content($"~/assets/img/{(index2 <= images.Length ? images[index2 - 1] : "default.jpg")}");
+
+                            <div class="tab-pane fade @activeClass" id="departments-tab-@index2">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-8 order-2 order-lg-1">
+                                        <h3 class="fw-bold text-primary">@dep.Name</h3>
+                                        <p class="fst-italic text-muted">
+                                            @(string.IsNullOrEmpty(dep.Description)
+                                                                                ? "No additional information available for this department."
+                                                                                : dep.Description)
+                                </p>
+                            </div>
+                            <div class="col-lg-4 text-center order-1 order-lg-2">
+                                <img src="@imagePath"
+                                     alt="@dep.Name"
+                                     class="img-fluid rounded shadow-sm"
+                                     style="max-height: 220px; object-fit: cover;" />
+                            </div>
+                        </div>
+                    </div>
+                                                ;
+                            index2++;
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

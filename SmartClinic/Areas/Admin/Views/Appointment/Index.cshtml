@@ -1,0 +1,294 @@
+﻿@model IEnumerable<SmartClinic.View_Models.AppointmentVM>
+
+@{
+    ViewData["Title"] = "Appointments";
+}
+
+<style>
+    .search-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .search-input {
+        width: 300px;
+        border: 1px solid #ced4da;
+        border-radius: 8px;
+        padding: 8px 12px;
+        outline: none;
+        transition: 0.2s;
+    }
+
+        .search-input:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 4px rgba(13, 110, 253, 0.3);
+        }
+
+    .btn-primary-custom {
+        background-color: #28a745;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        padding: 8px 16px;
+        font-weight: 500;
+        transition: 0.2s;
+    }
+
+        .btn-primary-custom:hover {
+            background-color: #218838;
+        }
+
+    .table-container {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        padding: 20px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+    }
+
+    th {
+        background-color: #f1f5ff;
+        color: #0d6efd;
+        padding: 12px;
+        font-weight: 600;
+    }
+
+    td {
+        padding: 12px;
+        border-top: 1px solid #e9ecef;
+        vertical-align: middle;
+    }
+
+    .badge {
+        border-radius: 12px;
+        padding: 5px 10px;
+        font-size: 0.85rem;
+    }
+
+    .action-buttons a,
+    .action-buttons form {
+        display: inline-block;
+        margin: 0 3px;
+    }
+
+    .btn-sm {
+        border: none;
+        border-radius: 6px;
+        padding: 5px 10px;
+        color: #fff !important;
+        font-size: 0.85rem;
+        transition: 0.2s;
+    }
+
+    .btn-info {
+        background-color: #17a2b8;
+    }
+
+    .btn-warning {
+        background-color: #f0ad4e;
+    }
+
+    .btn-danger {
+        background-color: #dc3545;
+    }
+
+    .btn-info:hover {
+        background-color: #138496;
+    }
+
+    .btn-warning:hover {
+        background-color: #ec971f;
+    }
+
+    .btn-danger:hover {
+        background-color: #c82333;
+    }
+
+    /* pagination styling */
+    .pagination {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .page-item {
+        margin: 0 3px;
+    }
+
+    .page-link {
+        border: 1px solid #dee2e6;
+        border-radius: 6px;
+        color: #0d6efd;
+        padding: 6px 12px;
+        text-decoration: none;
+        transition: 0.2s;
+    }
+
+        .page-link:hover {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+    .active-page {
+        background-color: #0d6efd;
+        color: white;
+        border-color: #0d6efd;
+    }
+</style>
+
+<div class="container mt-5">
+    <h2 class="text-center text-primary fw-bold mb-4">
+        <i class="bi bi-calendar-check"></i> Appointments List
+    </h2>
+
+    <div class="search-bar">
+        <form asp-action="Index" method="get" class="d-flex">
+            <input type="text" name="search" value="@ViewBag.Search" class="search-input" placeholder="Search by patient name..." />
+            <button type="submit" class="btn btn-primary ms-2">Search</button>
+        </form>
+
+        <a asp-action="Create" class="btn btn-primary-custom">
+            <i class="bi bi-plus-circle"></i> Add New Appointment
+        </a>
+    </div>
+
+    <div class="table-container">
+        <table id="appointmentsTable" class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Doctor</th>
+                    <th>Clinic</th>
+                    <th>Patient</th>
+                    <th>Status</th>
+                    <th>Notes</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    int index = 1;
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@index</td>
+                            <td>@item.AppointDate.ToString("yyyy-MM-dd")</td>
+                            <td>@item.AppointTime.ToString("hh:mm tt")</td>
+                            <td>@item.DoctorName</td>
+                            <td>@item.ClinicName</td>
+                            <td>@item.PatientName</td>
+                            <td>
+                                @switch (item.Status)
+                                {
+                                    case 0:
+                                        <span class="badge bg-warning text-dark">Pending</span>
+                                        break;
+                                    case 1:
+                                        <span class="badge bg-success">Confirmed</span>
+                                        break;
+                                    case 2:
+                                        <span class="badge bg-danger">Cancelled</span>
+                                        break;
+                                    default:
+                                        <span class="badge bg-secondary">Unknown</span>
+                                        break;
+                                }
+                            </td>
+                            <td class="text-start">@item.Notes</td>
+                            <td class="action-buttons">
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">
+                                    <i class="bi bi-pencil"></i> Edit
+                                </a>
+
+                                <!-- ✅ SweetAlert delete confirm -->
+                                <form asp-action="Delete" asp-route-id="@item.Id" method="post" class="delete-form d-inline">
+                                    <button type="submit" class="btn btn-danger btn-sm">
+                                        <i class="bi bi-trash"></i> Delete
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                        index++;
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="9" class="text-center text-muted py-4">
+                            <i class="bi bi-info-circle"></i> No appointments found
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Pagination -->
+    @if (ViewBag.TotalPages > 1)
+    {
+        <div class="pagination">
+            @for (int i = 1; i <= ViewBag.TotalPages; i++)
+            {
+                if (i == ViewBag.CurrentPage)
+                {
+                    <span class="page-link active-page">@i</span>
+                }
+                else
+                {
+                    <a class="page-link" asp-action="Index" asp-route-page="@i" asp-route-search="@ViewBag.Search">@i</a>
+                }
+            }
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        // ✅ عرض رسالة نجاح بعد الإضافة أو التعديل أو الحذف
+        @if (TempData["Success"] != null)
+        {
+                <text>
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Success!',
+                        text: '@TempData["Success"]',
+                        showConfirmButton: false,
+                        timer: 2000
+                    });
+                </text>
+        }
+
+        // ✅ رسالة تأكيد الحذف
+        document.querySelectorAll('.delete-form').forEach(form => {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                Swal.fire({
+                    title: 'Are you sure?',
+                    text: "This appointment will be permanently deleted!",
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    cancelButtonColor: '#3085d6',
+                    confirmButtonText: 'Yes, delete it!',
+                    cancelButtonText: 'Cancel'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        form.submit();
+                    }
+                });
+            });
+        });
+    </script>
+}

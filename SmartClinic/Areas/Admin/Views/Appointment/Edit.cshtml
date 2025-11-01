@@ -1,0 +1,147 @@
+﻿@model SmartClinic.View_Models.AppointmentVM
+
+@{
+    ViewData["Title"] = "Edit Appointment";
+}
+
+<style>
+    .form-container {
+        max-width: 800px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 35px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-title {
+        text-align: center;
+        font-weight: 700;
+        color: #0d6efd;
+        margin-bottom: 25px;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .btn-custom {
+        min-width: 130px;
+        font-weight: 600;
+        padding: 10px 18px;
+        border-radius: 8px;
+    }
+
+    .form-select, .form-control {
+        border-radius: 8px;
+        border: 1px solid #ced4da;
+    }
+
+    .row-gap {
+        row-gap: 20px;
+    }
+
+    .btn-primary {
+        background: #0d6efd;
+    }
+</style>
+
+<div class="form-container">
+    <h3 class="form-title">
+        <i class="bi bi-pencil-square"></i> Edit Appointment
+    </h3>
+
+    <form asp-action="Edit" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+
+        <div class="row row-gap">
+            <!-- Doctor -->
+            <div class="col-md-6">
+                <label class="form-label">Doctor</label>
+                <select asp-for="DoctorId" class="form-select" required>
+                    <option value="">-- Select Doctor --</option>
+                    @foreach (var doctor in ViewBag.Doctors)
+                    {
+                        <option value="@doctor.Id" >@doctor.FullName</option>
+                    }
+                </select>
+                <span asp-validation-for="DoctorId" class="text-danger"></span>
+            </div>
+
+            <!-- Clinic -->
+            <div class="col-md-6">
+                <label class="form-label">Clinic</label>
+                <select asp-for="ClinicId" class="form-select" required>
+                    <option value="">-- Select Clinic --</option>
+                    @foreach (var clinic in ViewBag.Clinics)
+                    {
+                        <option value="@clinic.Id" >@clinic.Name</option>
+                    }
+                </select>
+                <span asp-validation-for="ClinicId" class="text-danger"></span>
+            </div>
+
+            <!-- Patient -->
+            <div class="col-md-6">
+                <label class="form-label">Patient</label>
+                <select asp-for="PatientId" class="form-select" required>
+                    <option value="">-- Select Patient --</option>
+                    @foreach (var patient in ViewBag.Patients)
+                    {
+                        <option value="@patient.Id">@patient.FullName</option>
+                    }
+                </select>
+                <span asp-validation-for="PatientId" class="text-danger"></span>
+            </div>
+
+            <!-- Date -->
+            <div class="col-md-6">
+                <label class="form-label">Date</label>
+                <input asp-for="AppointDate" type="date" class="form-control" required />
+                <span asp-validation-for="AppointDate" class="text-danger"></span>
+            </div>
+
+            <!-- Time -->
+            <div class="col-md-6">
+                <label class="form-label">Time</label>
+                <input asp-for="AppointTime" type="time" class="form-control" required />
+                <span asp-validation-for="AppointTime" class="text-danger"></span>
+            </div>
+
+            <!-- Status -->
+            <div class="col-md-6">
+                <label class="form-label">Status</label>
+                <select asp-for="Status" class="form-select">
+                    <option value="0" >Pending</option>
+                    <option value="1" >Confirmed</option>
+                    <option value="2" >Cancelled</option>
+                </select>
+                <span asp-validation-for="Status" class="text-danger"></span>
+            </div>
+
+            <!-- Notes -->
+            <div class="col-12">
+                <label class="form-label">Notes</label>
+                <textarea asp-for="Notes" class="form-control" rows="3" placeholder="Add notes here..."></textarea>
+                <span asp-validation-for="Notes" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center mt-4 gap-3">
+            <button type="submit" class="btn btn-primary btn-custom">
+                <i class="bi bi-check-circle"></i> Update
+            </button>
+            <a asp-action="Index" class="btn btn-secondary btn-custom">
+                <i class="bi bi-arrow-left-circle"></i> Back
+            </a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

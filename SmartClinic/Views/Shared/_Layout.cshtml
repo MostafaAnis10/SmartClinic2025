@@ -1,0 +1,155 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SmartClinic</title>
+
+    <!-- ========== Favicon ========== -->
+    <link href="~/assets/img/favicon.png" rel="icon">
+    <link href="~/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- ========== Fonts ========== -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ========== Vendor CSS Files ========== -->
+    <link href="~/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="~/assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+    <link href="~/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="~/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="~/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- ========== Main CSS Files ========== -->
+    <link href="~/assets/css/main.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/SmartClinic.styles.css" asp-append-version="true" />
+
+    @RenderSection("Styles", required: false)
+    <!-- ========== Custom Style ========== -->
+    <style>
+        /* ===== Global Reset ===== */
+        section {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ===== HERO ===== */
+        #hero {
+            position: relative;
+            width: 100%;
+            min-height: 90vh;
+            overflow: hidden;
+            background: #fff;
+            z-index: 1;
+        }
+
+            #hero img {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                z-index: 0;
+            }
+
+        /* ===== ABOUT ===== */
+        #about {
+            background-color: #fff;
+            padding: 80px 0;
+            margin-top: 0;
+            z-index: 1;
+        }
+
+        /* ===== STATS ===== */
+        #stats {
+            background: #f8f9fa;
+            padding: 80px 0;
+            z-index: 1;
+            margin: 0;
+        }
+
+        /* ===== SERVICES ===== */
+        #services {
+            background: #fff;
+            padding: 80px 0;
+            z-index: 1;
+        }
+
+        /* ===== APPOINTMENT (المشكلة هنا) ===== */
+        #appointment {
+            position: relative;
+            background: #f8f9fa;
+            padding: 100px 0;
+            z-index: 1;
+            margin-top: 0;
+        }
+
+        /* ===== FOOTER ===== */
+        footer,
+        #footer {
+            position: relative;
+            background: #fff;
+            border-top: 2px solid #e9ecef;
+            padding: 60px 0;
+            z-index: 0; /* أهم حاجة: أقل من كل الأقسام */
+        }
+
+        /* تأكد إن السكاشن كلها في ترتيب طبيعي من فوق لتحت */
+        body {
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+
+    
+
+</head>
+
+
+<body>
+    <!-- ===== Header ===== -->
+    
+
+
+    <!-- ===== Main Content ===== -->
+    <div class="container pb-5">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- ===== Footer ===== -->
+   
+    <!-- ===== Scroll Top Button ===== -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- ========== JS Files ========== -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Animation and UI Enhancements -->
+    <script src="~/assets/vendor/aos/aos.js"></script>
+    <script src="~/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="~/assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="~/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+    <!-- Main JS File -->
+    <script src="~/assets/js/main.js"></script>
+
+    <!-- Site Scripts -->
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

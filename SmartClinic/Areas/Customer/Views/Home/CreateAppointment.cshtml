@@ -1,0 +1,100 @@
+﻿@model SmartClinic.View_Models.AppointmentVM
+
+<section id="appointment" class="appointment section py-5">
+    <div class="container">
+
+        <div class="section-title text-center mb-4">
+            <h2 class="fw-bold text-primary">Make an Appointment</h2>
+            <p class="text-muted">Please fill in your details below to book an appointment.</p>
+        </div>
+
+        <!-- ✅ رسالة النجاح -->
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show text-center fw-semibold" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i> @TempData["Success"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        <form asp-action="CreateAppointment" method="post" class="row g-4 bg-light p-4 rounded shadow-sm">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <!-- Patient Info -->
+            <div class="col-md-4">
+                <label class="form-label fw-semibold">Full Name</label>
+                <input asp-for="PatientName" class="form-control" placeholder="Enter your full name" required />
+                <span asp-validation-for="PatientName" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label fw-semibold">Email</label>
+                <input asp-for="Email" class="form-control" placeholder="Enter your email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label fw-semibold">Phone</label>
+                <input asp-for="PhoneNumber" class="form-control" placeholder="Enter your phone number" required />
+                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Address</label>
+                <input asp-for="Address" class="form-control" placeholder="Enter your address" />
+                <span asp-validation-for="Address" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Date of Birth</label>
+                <input asp-for="DateOfBirth" type="date" class="form-control" />
+                <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+            </div>
+
+            <!-- Appointment Info -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Appointment Date</label>
+                <input asp-for="AppointDate" type="date" class="form-control" required />
+                <span asp-validation-for="AppointDate" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Appointment Time</label>
+                <input asp-for="AppointTime" type="time" class="form-control" required />
+                <span asp-validation-for="AppointTime" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Doctor</label>
+                <select asp-for="DoctorId" asp-items="@(new SelectList(ViewBag.Doctors, "Id", "FullName"))" class="form-select" required>
+                    <option value="">-- Select Doctor --</option>
+                </select>
+                <span asp-validation-for="DoctorId" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Clinic</label>
+                <select asp-for="ClinicId" asp-items="@(new SelectList(ViewBag.Clinics, "Id", "Name"))" class="form-select" required>
+                    <option value="">-- Select Clinic --</option>
+                </select>
+                <span asp-validation-for="ClinicId" class="text-danger"></span>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label fw-semibold">Notes</label>
+                <textarea asp-for="Notes" class="form-control" rows="3" placeholder="Any special request..."></textarea>
+                <span asp-validation-for="Notes" class="text-danger"></span>
+            </div>
+
+            <div class="col-12 text-center">
+                <button type="submit" class="btn btn-info text-white px-5 py-2 fw-semibold">
+                    <i class="bi bi-calendar2-check me-2"></i> Confirm Appointment
+                </button>
+            </div>
+        </form>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
